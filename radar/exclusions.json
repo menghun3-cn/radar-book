@@ -40758,5 +40758,40 @@
     "id": "luismoriguerra/cloudflare-vectorize-example",
     "reason": "below 50 stars",
     "excludedAt": "2026-11-29T23:34:07.477Z"
+  },
+  {
+    "id": "danielrosehill/claude-code-projects-index",
+    "reason": "llm: 该仓库为项目索引链接集合，非成套教程或书籍，不满足教学内容结构要求。",
+    "excludedAt": "2026-11-30T04:56:49.696Z"
+  },
+  {
+    "id": "ronikobrosly/awesome-data-leadership",
+    "reason": "llm: 资源为领导力精选列表，非成套教学课程或书籍，不符合教程/课程收录标准。",
+    "excludedAt": "2026-11-30T04:56:56.934Z"
+  },
+  {
+    "id": "illien-dev/quiron",
+    "reason": "llm: 该项目是用于文本人类化的实用工具/插件，并非成套教学课程或书籍",
+    "excludedAt": "2026-11-30T04:57:00.498Z"
+  },
+  {
+    "id": "ai-ksk/aiksk-minimax-h3-local-prompt",
+    "reason": "education signal too weak (1 readme terms, 0 lesson files)",
+    "excludedAt": "2026-11-30T04:57:01.248Z"
+  },
+  {
+    "id": "parisneo/lollms_personalities_zoo",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-11-30T04:57:01.539Z"
+  },
+  {
+    "id": "zeeshan020dev/zeeshan020dev",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-11-30T04:57:01.775Z"
+  },
+  {
+    "id": "adminmrobo/insurtech__case_classification_model_02",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-11-30T04:57:02.048Z"
   }
 ]
