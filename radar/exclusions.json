@@ -41168,5 +41168,25 @@
     "id": "sanjayyadavgithub/tutedude-assignment-for-gen-ai",
     "reason": "below 50 stars",
     "excludedAt": "2026-12-05T23:38:39.576Z"
+  },
+  {
+    "id": "haremank/nsfw-prompt",
+    "reason": "llm: 该仓库为特定场景下的提示词编译工具（Agent Skill），属于应用类工具，非系统性AI教程或课程。",
+    "excludedAt": "2026-12-06T04:46:20.802Z"
+  },
+  {
+    "id": "wenaixi/dsh-ponytail",
+    "reason": "education signal too weak (0 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-06T04:46:21.701Z"
+  },
+  {
+    "id": "lhducc/mental-model-first",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-06T04:46:21.990Z"
+  },
+  {
+    "id": "rexmiao/little-chinese-adventurers",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-06T04:46:22.252Z"
   }
 ]
