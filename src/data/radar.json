@@ -29,17 +29,17 @@
       "name": "repositories: topic:ai-education fork:false",
       "status": "bounded",
       "count": 200,
-      "total": 671,
+      "total": 672,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: topic:prompt-engineering fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 26332,
+      "total": 26424,
       "pages": 2,
-      "firstPage": 5
+      "firstPage": 7
     },
     {
       "name": "repositories: topic:machine-learning tutorial fork:false",
@@ -47,23 +47,23 @@
       "count": 200,
       "total": 2392,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: topic:deep-learning tutorial fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 1534,
+      "total": 1536,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: topic:generative-ai tutorial fork:false",
-      "status": "ok",
-      "count": 44,
+      "status": "bounded",
+      "count": 200,
       "total": 244,
-      "pages": 1,
-      "firstPage": 3
+      "pages": 2,
+      "firstPage": 1
     },
     {
       "name": "repositories: topic:jupyter-notebooks course fork:false",
@@ -79,57 +79,55 @@
       "count": 200,
       "total": 810,
       "pages": 2,
-      "firstPage": 1
+      "firstPage": 3
     },
     {
       "name": "repositories: \"prompt engineering\" interactive in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 70978,
+      "total": 71056,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: \"LLM course\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 3578,
+      "total": 3582,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: \"generative AI\" \"tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 19285,
+      "total": 19300,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: \"AI tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 4099,
+      "total": 4106,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "code: \"interactive tutorial\" \"prompt\" path:README.md",
-      "status": "unavailable",
+      "status": "ok",
       "count": 0,
       "total": 0,
-      "pages": 0,
-      "firstPage": 1,
-      "error": "GitHub API request failed after 4 attempts: https://api.github.com/search/code?q=%22interactive%20tutorial%22%20%22prompt%22%20path%3AREADME.md&page=1&per_page=100"
+      "pages": 1,
+      "firstPage": 1
     },
     {
       "name": "code: \"LLM\" \"course\" path:README.md",
-      "status": "unavailable",
-      "count": 0,
-      "total": 0,
-      "pages": 0,
-      "firstPage": 1,
-      "error": "GitHub API request failed after 4 attempts: https://api.github.com/search/code?q=%22LLM%22%20%22course%22%20path%3AREADME.md&page=1&per_page=100"
+      "status": "ok",
+      "count": 4,
+      "total": 4,
+      "pages": 1,
+      "firstPage": 1
     },
     {
       "name": "code: \"generative AI\" \"tutorial\" path:README.md",
@@ -148,10 +146,10 @@
       "firstPage": 1
     }
   ],
-  "newProjects": 0,
+  "newProjects": 2,
   "metadata": {
-    "ok": 483,
-    "failed": 2
+    "ok": 482,
+    "failed": 3
   },
   "pendingReview": {
     "pending": 0,
@@ -160,15 +158,15 @@
     "unavailable": 0
   },
   "discovery": {
-    "candidates": 15,
-    "checked": 0,
-    "rejected": 15,
+    "candidates": 14,
+    "checked": 2,
+    "rejected": 12,
     "deferred": 0,
     "sources": 18
   },
-  "totalProjects": 485,
-  "projectsSha256": "ae6c539e22ec34132a57ddf0a0d09563e74a362109b935380470af3fd9cb90f0",
-  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/48387392989",
+  "totalProjects": 487,
+  "projectsSha256": "fa4676b5bb97df2180846318a0434f1fda118b4411c9a888677ced838dcfeaf5",
+  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/48539737031",
   "dryRun": false,
-  "lastRunAt": "2026-12-09T19:47:18.138Z"
+  "lastRunAt": "2026-12-10T12:04:33.909Z"
 }
