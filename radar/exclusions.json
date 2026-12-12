@@ -41628,5 +41628,35 @@
     "id": "owenzsz/hf-posttrain-rl-portfolio",
     "reason": "below 50 stars",
     "excludedAt": "2026-12-11T22:42:45.686Z"
+  },
+  {
+    "id": "rajucs/shiporix-ai-engineering-toolkit",
+    "reason": "education signal too weak (2 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-12T13:01:46.759Z"
+  },
+  {
+    "id": "aqm857886159/nomi",
+    "reason": "llm: 该仓库是桌面视频制作工具，非教学课程或书籍",
+    "excludedAt": "2026-12-12T13:01:50.388Z"
+  },
+  {
+    "id": "phareworks/comfyui-photoshoot",
+    "reason": "llm: 该仓库是 ComfyUI 自定义节点工具包，虽含提示词文档，但非教学课程",
+    "excludedAt": "2026-12-12T13:01:53.260Z"
+  },
+  {
+    "id": "keyvanhardani/oic-i-agentic-ai-tutorials",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-12T13:01:53.513Z"
+  },
+  {
+    "id": "rahulkeswani13/rag-labs",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-12T13:01:53.842Z"
+  },
+  {
+    "id": "vinayakmokashi/cheese-rag",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-12T13:01:54.131Z"
   }
 ]
