@@ -27,43 +27,43 @@
     },
     {
       "name": "repositories: topic:ai-education fork:false",
-      "status": "bounded",
-      "count": 200,
-      "total": 681,
-      "pages": 2,
-      "firstPage": 5
+      "status": "ok",
+      "count": 84,
+      "total": 684,
+      "pages": 1,
+      "firstPage": 7
     },
     {
       "name": "repositories: topic:prompt-engineering fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 26755,
+      "total": 26875,
       "pages": 2,
-      "firstPage": 5
+      "firstPage": 7
     },
     {
       "name": "repositories: topic:machine-learning tutorial fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 2395,
+      "total": 2400,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: topic:deep-learning tutorial fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 1538,
+      "total": 1539,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: topic:generative-ai tutorial fork:false",
-      "status": "bounded",
-      "count": 200,
+      "status": "ok",
+      "count": 46,
       "total": 246,
-      "pages": 2,
-      "firstPage": 1
+      "pages": 1,
+      "firstPage": 3
     },
     {
       "name": "repositories: topic:jupyter-notebooks course fork:false",
@@ -77,50 +77,49 @@
       "name": "repositories: \"interactive tutorial\" \"artificial intelligence\" in:readme fork:false",
       "status": "bounded",
       "count": 200,
-      "total": 813,
+      "total": 816,
       "pages": 2,
-      "firstPage": 1
+      "firstPage": 3
     },
     {
       "name": "repositories: \"prompt engineering\" interactive in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 71293,
+      "total": 71356,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: \"LLM course\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 3605,
+      "total": 3614,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: \"generative AI\" \"tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 19365,
+      "total": 19389,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: \"AI tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 4142,
+      "total": 4149,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "code: \"interactive tutorial\" \"prompt\" path:README.md",
-      "status": "unavailable",
+      "status": "ok",
       "count": 0,
       "total": 0,
-      "pages": 0,
-      "firstPage": 1,
-      "error": "GitHub API request failed after 4 attempts: https://api.github.com/search/code?q=%22interactive%20tutorial%22%20%22prompt%22%20path%3AREADME.md&page=1&per_page=100"
+      "pages": 1,
+      "firstPage": 1
     },
     {
       "name": "code: \"LLM\" \"course\" path:README.md",
@@ -148,7 +147,7 @@
       "firstPage": 1
     }
   ],
-  "newProjects": 0,
+  "newProjects": 1,
   "metadata": {
     "ok": 485,
     "failed": 2
@@ -160,15 +159,15 @@
     "unavailable": 0
   },
   "discovery": {
-    "candidates": 10,
-    "checked": 0,
-    "rejected": 10,
+    "candidates": 15,
+    "checked": 1,
+    "rejected": 14,
     "deferred": 0,
     "sources": 18
   },
-  "totalProjects": 487,
-  "projectsSha256": "198a72aa35cad9028ea4ae210efe7da7e75a2163b87b4495ee6d7edee5a9509d",
-  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/49080336187",
+  "totalProjects": 488,
+  "projectsSha256": "d56f47fa5e65579b41d99f423cee7fd1a85145e9ce5a6c338b8c490ffcf10b0b",
+  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/49200939697",
   "dryRun": false,
-  "lastRunAt": "2026-12-13T07:22:02.624Z"
+  "lastRunAt": "2026-12-14T02:57:53.959Z"
 }
