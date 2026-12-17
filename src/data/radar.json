@@ -4,8 +4,8 @@
     {
       "name": "repositories: topic:interactive-tutorial ai fork:false",
       "status": "ok",
-      "count": 14,
-      "total": 14,
+      "count": 15,
+      "total": 15,
       "pages": 1,
       "firstPage": 1
     },
@@ -29,17 +29,17 @@
       "name": "repositories: topic:ai-education fork:false",
       "status": "bounded",
       "count": 200,
-      "total": 714,
+      "total": 715,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: topic:prompt-engineering fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 27460,
+      "total": 27504,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "repositories: topic:machine-learning tutorial fork:false",
@@ -47,7 +47,7 @@
       "count": 200,
       "total": 2407,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: topic:deep-learning tutorial fork:false",
@@ -55,15 +55,15 @@
       "count": 200,
       "total": 1545,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: topic:generative-ai tutorial fork:false",
-      "status": "ok",
-      "count": 53,
-      "total": 253,
-      "pages": 1,
-      "firstPage": 3
+      "status": "bounded",
+      "count": 200,
+      "total": 255,
+      "pages": 2,
+      "firstPage": 1
     },
     {
       "name": "repositories: topic:jupyter-notebooks course fork:false",
@@ -79,39 +79,39 @@
       "count": 200,
       "total": 822,
       "pages": 2,
-      "firstPage": 5
+      "firstPage": 7
     },
     {
       "name": "repositories: \"prompt engineering\" interactive in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 71646,
+      "total": 71682,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: \"LLM course\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 3637,
+      "total": 3638,
       "pages": 2,
-      "firstPage": 1
+      "firstPage": 3
     },
     {
       "name": "repositories: \"generative AI\" \"tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 19471,
+      "total": 19483,
       "pages": 2,
-      "firstPage": 7
+      "firstPage": 9
     },
     {
       "name": "repositories: \"AI tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 4179,
+      "total": 4180,
       "pages": 2,
-      "firstPage": 1
+      "firstPage": 3
     },
     {
       "name": "code: \"interactive tutorial\" \"prompt\" path:README.md",
@@ -123,12 +123,11 @@
     },
     {
       "name": "code: \"LLM\" \"course\" path:README.md",
-      "status": "unavailable",
-      "count": 0,
-      "total": 0,
-      "pages": 0,
-      "firstPage": 1,
-      "error": "GitHub API request failed after 4 attempts: https://api.github.com/search/code?q=%22LLM%22%20%22course%22%20path%3AREADME.md&page=1&per_page=100"
+      "status": "ok",
+      "count": 4,
+      "total": 4,
+      "pages": 1,
+      "firstPage": 1
     },
     {
       "name": "code: \"generative AI\" \"tutorial\" path:README.md",
@@ -147,9 +146,9 @@
       "firstPage": 1
     }
   ],
-  "newProjects": 1,
+  "newProjects": 0,
   "metadata": {
-    "ok": 490,
+    "ok": 491,
     "failed": 2
   },
   "pendingReview": {
@@ -159,15 +158,15 @@
     "unavailable": 0
   },
   "discovery": {
-    "candidates": 15,
-    "checked": 1,
+    "candidates": 14,
+    "checked": 0,
     "rejected": 14,
     "deferred": 0,
     "sources": 18
   },
   "totalProjects": 493,
-  "projectsSha256": "ff79d4b31235ee4596c92618d80fd29313537f71cefb7c1743b4246b36eb38c4",
-  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/50047704319",
+  "projectsSha256": "281e1e466258304ebfbaadbf54d6321ee9e64d1d053ded598bb1cbd178d63c6b",
+  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/50117422619",
   "dryRun": false,
-  "lastRunAt": "2026-12-17T12:11:06.148Z"
+  "lastRunAt": "2026-12-17T17:52:37.219Z"
 }
