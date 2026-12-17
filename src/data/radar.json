@@ -27,19 +27,19 @@
     },
     {
       "name": "repositories: topic:ai-education fork:false",
-      "status": "bounded",
-      "count": 200,
-      "total": 715,
+      "status": "ok",
+      "count": 117,
+      "total": 717,
       "pages": 2,
-      "firstPage": 5
+      "firstPage": 7
     },
     {
       "name": "repositories: topic:prompt-engineering fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 27504,
+      "total": 27513,
       "pages": 2,
-      "firstPage": 1
+      "firstPage": 3
     },
     {
       "name": "repositories: topic:machine-learning tutorial fork:false",
@@ -47,7 +47,7 @@
       "count": 200,
       "total": 2407,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "repositories: topic:deep-learning tutorial fork:false",
@@ -55,15 +55,15 @@
       "count": 200,
       "total": 1545,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "repositories: topic:generative-ai tutorial fork:false",
-      "status": "bounded",
-      "count": 200,
+      "status": "ok",
+      "count": 55,
       "total": 255,
-      "pages": 2,
-      "firstPage": 1
+      "pages": 1,
+      "firstPage": 3
     },
     {
       "name": "repositories: topic:jupyter-notebooks course fork:false",
@@ -75,51 +75,52 @@
     },
     {
       "name": "repositories: \"interactive tutorial\" \"artificial intelligence\" in:readme fork:false",
-      "status": "bounded",
-      "count": 200,
+      "status": "ok",
+      "count": 22,
       "total": 822,
-      "pages": 2,
-      "firstPage": 7
+      "pages": 1,
+      "firstPage": 9
     },
     {
       "name": "repositories: \"prompt engineering\" interactive in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 71682,
+      "total": 71686,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "repositories: \"LLM course\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 3638,
+      "total": 3641,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "repositories: \"generative AI\" \"tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 19483,
+      "total": 19486,
       "pages": 2,
-      "firstPage": 9
+      "firstPage": 1
     },
     {
       "name": "repositories: \"AI tutorial\" in:readme fork:false",
       "status": "search-cap",
       "count": 200,
-      "total": 4180,
+      "total": 4181,
       "pages": 2,
-      "firstPage": 3
+      "firstPage": 5
     },
     {
       "name": "code: \"interactive tutorial\" \"prompt\" path:README.md",
-      "status": "ok",
+      "status": "unavailable",
       "count": 0,
       "total": 0,
-      "pages": 1,
-      "firstPage": 1
+      "pages": 0,
+      "firstPage": 1,
+      "error": "GitHub API request failed after 4 attempts: https://api.github.com/search/code?q=%22interactive%20tutorial%22%20%22prompt%22%20path%3AREADME.md&page=1&per_page=100"
     },
     {
       "name": "code: \"LLM\" \"course\" path:README.md",
@@ -158,15 +159,15 @@
     "unavailable": 0
   },
   "discovery": {
-    "candidates": 14,
+    "candidates": 8,
     "checked": 0,
-    "rejected": 14,
+    "rejected": 8,
     "deferred": 0,
     "sources": 18
   },
   "totalProjects": 493,
-  "projectsSha256": "281e1e466258304ebfbaadbf54d6321ee9e64d1d053ded598bb1cbd178d63c6b",
-  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/50117422619",
+  "projectsSha256": "c645c327477e43b7876d6b3fba6762095b9fb0b50ffc68730ac2023ec85ded7b",
+  "runUrl": "https://github.com/menghun3-cn/radar-book/actions/runs/50163227865",
   "dryRun": false,
-  "lastRunAt": "2026-12-17T17:52:37.219Z"
+  "lastRunAt": "2026-12-17T21:45:00.732Z"
 }

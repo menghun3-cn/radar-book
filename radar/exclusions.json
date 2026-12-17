@@ -42293,5 +42293,45 @@
     "id": "laowang-ai-xbb/ms-genai-illustrated-zh",
     "reason": "below 50 stars",
     "excludedAt": "2026-12-17T17:52:37.214Z"
+  },
+  {
+    "id": "agentclientprotocol/agent-client-protocol",
+    "reason": "llm: 该仓库是协议规范及SDK定义，非教程书籍，无成套教学章节",
+    "excludedAt": "2026-12-17T21:44:44.022Z"
+  },
+  {
+    "id": "jaisurya-dev-art/rigby2d",
+    "reason": "llm: 该仓库是2D骨骼动画工具，虽含内置教程但非AI主题，不满足教学性质及AI领域条件。",
+    "excludedAt": "2026-12-17T21:44:47.608Z"
+  },
+  {
+    "id": "chisiki1/muse-agent-operations-kit",
+    "reason": "education signal too weak (1 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-17T21:44:48.574Z"
+  },
+  {
+    "id": "griddynamics/rosetta",
+    "reason": "llm: 该仓库是AI编码代理的工程治理框架与工具集，非教学课程或书籍。",
+    "excludedAt": "2026-12-17T21:44:56.806Z"
+  },
+  {
+    "id": "chenzihong-gavin/paper-prompt",
+    "reason": "llm: 内容为工具型Prompt集合，非成套章节或课程结构",
+    "excludedAt": "2026-12-17T21:44:59.708Z"
+  },
+  {
+    "id": "cl4y0101/jawab",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-17T21:44:59.984Z"
+  },
+  {
+    "id": "shotamart/skillwill-ai-shota-martkoplishvili",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-17T21:45:00.385Z"
+  },
+  {
+    "id": "marlondocouto2/ml-foundations",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-17T21:45:00.674Z"
   }
 ]
