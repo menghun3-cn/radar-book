@@ -147,9 +147,9 @@
 - [vectordb-recipes (lancedb)](https://github.com/lancedb/vectordb-recipes): LanceDB官方示例集，提供RAG、多模态搜索及AI Agent的实战教程与代码
 - [deep-learning-keras-tf-tutorial (codebasics)](https://github.com/codebasics/deep-learning-keras-tf-tutorial): 配合视频系列，用 TensorFlow 2 和 Keras 从零系统学习深度学习的教程
 - [Transformers-for-NLP-2nd-Edition (Denis2054)](https://github.com/Denis2054/Transformers-for-NLP-2nd-Edition): 《Transformers for NLP》第二版教材代码，涵盖从BERT到GPT-4的理论与实战章节。
+- [prompt-and-agent-engineering (O2eg)](https://github.com/O2eg/prompt-and-agent-engineering): 实用教程书籍，涵盖提示词工程与智能体软件开发，含多语言版本及练习
 - [AI-Bootcamp (curiousily)](https://github.com/curiousily/AI-Bootcamp): 涵盖ML基础、LLM实战及Agent开发的AI工程自定进度训练营。
 - [kaggle-titanic (agconti)](https://github.com/agconti/kaggle-titanic): Kaggle泰坦尼克号竞赛入门教程，演示Python数据处理与机器学习分析全流程。
-- [prompt-and-agent-engineering (O2eg)](https://github.com/O2eg/prompt-and-agent-engineering): 实用教程书籍，涵盖提示词工程与智能体软件开发，含多语言版本及练习
 - [llm-python (onlyphantom)](https://github.com/onlyphantom/llm-python): LLM应用开发教程，含LangChain等代码示例及视频课程。
 - [Awesome-Long-Horizon-Agents (RUC-NLPIR)](https://github.com/RUC-NLPIR/Awesome-Long-Horizon-Agents): 系统化梳理长时程 AI Agent 的理论基础、工程实现及前沿挑战的综合教程。
 - [learn-modern-ai-python (panaversity)](https://github.com/panaversity/learn-modern-ai-python): 潘纳弗西认证AI工程师课程配套的Python编程基础教程，含章节与练习。
@@ -165,8 +165,8 @@
 - [how-to-train-your-gpt-zh (l0K1ngg)](https://github.com/l0K1ngg/how-to-train-your-gpt-zh): 从零手写现代GPT模型的中文教程，含分词、注意力及LoRA微调全套代码。
 - [Trace (microsoft)](https://github.com/microsoft/Trace): Microsoft推出的AI Agent端到端生成式优化工具，提供从基础到高级的成套教程。
 - [deep-learning-notes (datawhalechina)](https://github.com/datawhalechina/deep-learning-notes): 系统整理从神经网络到LLM的深度学习教程，含公式推导与代码实践
-- [miyagi (Azure-Samples)](https://github.com/Azure-Samples/miyagi): 基于微软Copilot栈的自导式AI应用开发工作坊，含提示工程与Agent教程。
 - [ai-business-skills (minhnv0807)](https://github.com/minhnv0807/ai-business-skills): 双语 AI 营销技能教程，包含 144 个 Agent 技能、19 个工作流及营销思维知识章节。
+- [miyagi (Azure-Samples)](https://github.com/Azure-Samples/miyagi): 基于微软Copilot栈的自导式AI应用开发工作坊，含提示工程与Agent教程。
 - [mlops-coding-course (MLOps-Courses)](https://github.com/MLOps-Courses/mlops-coding-course): MLOps Coding Course 的工程化教程，聚焦生产级机器学习项目的实践方法与可运行代码示例。
 - [LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing (ghimiresunil)](https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing): LLM核心技术与实战教程，涵盖架构、训练、推理及对齐等完整课程。
 - [edu (wandb)](https://github.com/wandb/edu): W&B 官方 AI 学院课程资料，涵盖 LLM、MLOps 及机器学习实践。
@@ -334,10 +334,10 @@
 - [Claude-PHP-SDK (claude-php)](https://github.com/claude-php/Claude-PHP-SDK): Claude PHP SDK附带17节Agentic AI实战教程
 - [Awesome-LLM-Interview (laoshan-song)](https://github.com/laoshan-song/Awesome-LLM-Interview): 系统化的LLM面试知识点笔记，涵盖原理、训练、推理及工程实践，含题库与项目实战。
 - [AcousticsML (RAMshades)](https://github.com/RAMshades/AcousticsML): 面向声学领域的机器学习教程，涵盖从信号处理到深度学习的六章成套 Jupyter Notebook 课程材料。
+- [prompting-master-brain (AgriciDaniel)](https://github.com/AgriciDaniel/prompting-master-brain): 基于官方文档的提示工程知识库，含跨模型指南、模板及评估标准。
 - [data-science-on-aws (aws-samples)](https://github.com/aws-samples/data-science-on-aws): 基于O'Reilly书籍的AWS生成式AI与数据科学实战课程，含5个部分及Jupyter实操
 - [btp-cap-genai-rag (SAP-samples)](https://github.com/SAP-samples/btp-cap-genai-rag): SAP BTP GenAI邮件洞察教程，涵盖RAG集成与LangChain实战部署
 - [scipy-2017-cython-tutorial (kwmsmith)](https://github.com/kwmsmith/scipy-2017-cython-tutorial): 针对 SciPy 会议的 Cython 高级教程，包含从 CPython 底层到性能优化的多章 Jupyter 练习。
-- [prompting-master-brain (AgriciDaniel)](https://github.com/AgriciDaniel/prompting-master-brain): 基于官方文档的提示工程知识库，含跨模型指南、模板及评估标准。
 - [AI-roadmap (h9-tec)](https://github.com/h9-tec/AI-roadmap): 面向零基础用户的AI学习路线图，按数学、CS及专业赛道组织免费资源。
 - [LLM-GenAI-Transformers-Notebooks (avikumart)](https://github.com/avikumart/LLM-GenAI-Transformers-Notebooks): 涵盖LLM从零构建、微调及RAG的配套教程笔记本
 - [ecommerce-ai-skills (kangise)](https://github.com/kangise/ecommerce-ai-skills): 面向跨境电商的AI知识库，含69章教程、878个提示词及Agent技能包，支持多语言阅读与安装。
@@ -364,8 +364,8 @@
 - [Awesome-Prompt-Engineering (natnew)](https://github.com/natnew/Awesome-Prompt-Engineering): 体系化AI提示工程与智能体开发课程，含结构化项目实战与理论章节。
 - [ClaudeCode-Workflow-Lab (Frisher1)](https://github.com/Frisher1/ClaudeCode-Workflow-Lab): 基于Claude Code思想的AI工作流对抗性验证引擎，提供15章课程与14个实战实验。
 - [awesome-ai-agent-learning (2182977liu-bit)](https://github.com/2182977liu-bit/awesome-ai-agent-learning): 一套从零构建 AI Agent 的中文保姆级教程，涵盖原理、代码与实战
-- [ai-native-pm-os (vishalmdi)](https://github.com/vishalmdi/ai-native-pm-os): 面向产品管理者的Claude Code实战课程，含11个模块及完整交付物
 - [developers-guide-to-ai (jorshali)](https://github.com/jorshali/developers-guide-to-ai): No Starch Press 出版的 AI 开发指南书籍配套代码，涵盖 LLM 应用、提示词、RAG、微调及 Agent 系统实战。
+- [ai-native-pm-os (vishalmdi)](https://github.com/vishalmdi/ai-native-pm-os): 面向产品管理者的Claude Code实战课程，含11个模块及完整交付物
 - [tensorflow-practice (zht007)](https://github.com/zht007/tensorflow-practice): TensorFlow机器学习入门教程，涵盖笔记、实战项目与强化学习练习
 - [ai-with-python-series (rjrahul24)](https://github.com/rjrahul24/ai-with-python-series): 基于Python的AI教程系列，包含从语言基础到NLP等章节的代码与实践。
 - [PocketFlow-Tutorial-Website-Chatbot (The-Pocket)](https://github.com/The-Pocket/PocketFlow-Tutorial-Website-Chatbot): PocketFlow 官方教程项目，演示如何构建低维护的网站 AI 客服，自动读取网页内容并回答用户问题。
@@ -486,8 +486,8 @@
 - [ai-resources (arkie-develops)](https://github.com/arkie-develops/ai-resources): 一套关于生成式AI和提示工程的教学资源库，包含逐步指南和代码示例。
 - [knowledge-repository (niderhoff)](https://github.com/niderhoff/knowledge-repository): 汇集数据科学与机器学习学习资源、课程链接及代码示例的结构化知识库。
 - [genai-essentials (schwartz1375)](https://github.com/schwartz1375/genai-essentials): 该仓库提供生成式AI与LLM的Jupyter教程课程，涵盖安全、RAG、Agent框架及MCP集成。
-- [LangChain (DataForScience)](https://github.com/DataForScience/LangChain): DataForScience出品的LangChain实战教程，含六章课件与Notebook，覆盖生成式AI管线开发。
 - [ai-creator-academy (Anil-matcha)](https://github.com/Anil-matcha/ai-creator-academy): 面向创作者的生成式AI变现课程，含多轨多模块教程。
+- [LangChain (DataForScience)](https://github.com/DataForScience/LangChain): DataForScience出品的LangChain实战教程，含六章课件与Notebook，覆盖生成式AI管线开发。
 - [prompt-challenges (erweixin)](https://github.com/erweixin/prompt-challenges): 涵盖从基础提示到MCP及智能体工作流的完整LLM实战学习路径
 - [adv_nlp_workshop_odsc_europe22 (dipanjanS)](https://github.com/dipanjanS/adv_nlp_workshop_odsc_europe22): 这是一个关于高级自然语言处理的研讨会教程，涵盖词嵌入、CNN/LSTM及Transformer等深度学习方法。
 - [ai-summer-of-code (zion-king)](https://github.com/zion-king/ai-summer-of-code): 为期四周的生成式AI实战课程，涵盖LLM开发、RAG及代理系统等内容。
