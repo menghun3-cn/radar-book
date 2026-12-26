@@ -43213,5 +43213,35 @@
     "id": "alexmontejodeluna/clinical-readmission-ai-governance-platform",
     "reason": "below 50 stars",
     "excludedAt": "2026-12-26T03:54:46.841Z"
+  },
+  {
+    "id": "daymade/claude-code-skills",
+    "reason": "llm: 该仓库是Claude Code技能插件集合，属于工具/插件市场，非结构化教程或课程。",
+    "excludedAt": "2026-12-26T12:12:54.112Z"
+  },
+  {
+    "id": "tingaicompass/ai-compass",
+    "reason": "llm: 该仓库是AI资源导航与周报汇总，非系统性课程或书籍，不满足教学材料成套章节的条件。",
+    "excludedAt": "2026-12-26T12:12:57.504Z"
+  },
+  {
+    "id": "logan-zou/logan-zou",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-26T12:13:00.927Z"
+  },
+  {
+    "id": "thefrizzy1/ai-motion-graphics",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-26T12:13:01.175Z"
+  },
+  {
+    "id": "zhimingxuxjtu/ai-engineering-from-scratch",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-26T12:13:01.425Z"
+  },
+  {
+    "id": "iamroyanirban/iamroyanirban",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-26T12:13:01.821Z"
   }
 ]
