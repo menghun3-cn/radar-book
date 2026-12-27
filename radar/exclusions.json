@@ -43373,5 +43373,40 @@
     "id": "alexmontejodeluna/fleet-aps-failure-conformal-ops-platform",
     "reason": "below 50 stars",
     "excludedAt": "2026-12-27T12:29:12.632Z"
+  },
+  {
+    "id": "yushui2022/moltskin-browser",
+    "reason": "education signal too weak (1 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-27T21:46:33.478Z"
+  },
+  {
+    "id": "agbelemi/google-flow-scripting-skill",
+    "reason": "education signal too weak (1 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-27T21:46:34.201Z"
+  },
+  {
+    "id": "ravsau/token-maxxing-prompts",
+    "reason": "llm: 该仓库为实用提示词工具集而非教程或课程，不符合教学性质与成套章节要求",
+    "excludedAt": "2026-12-27T21:46:37.079Z"
+  },
+  {
+    "id": "emily-power/krea2_guide_site",
+    "reason": "education signal too weak (0 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-27T21:46:37.854Z"
+  },
+  {
+    "id": "guicortei/feynman-technique",
+    "reason": "education signal too weak (2 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-27T21:46:38.674Z"
+  },
+  {
+    "id": "h7jb/prompt-sys",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-27T21:46:38.973Z"
+  },
+  {
+    "id": "skillmaple/free-ai-projects",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-27T21:46:39.211Z"
   }
 ]
