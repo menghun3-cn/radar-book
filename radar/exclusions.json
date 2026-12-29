@@ -43618,5 +43618,55 @@
     "id": "midopa-dept/ai-knowledge-atlas",
     "reason": "below 50 stars",
     "excludedAt": "2026-12-29T14:18:35.240Z"
+  },
+  {
+    "id": "haremank/image-prompt-compiler",
+    "reason": "llm: 该仓库是用于多模型提示词编译的Agent工具（Skill），属于工具实现而非教学性质的课程或书籍。",
+    "excludedAt": "2026-12-29T23:08:20.945Z"
+  },
+  {
+    "id": "ayanlin1688/muse-tiktok-skill",
+    "reason": "education signal too weak (0 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-29T23:08:21.838Z"
+  },
+  {
+    "id": "joshp123/jjpstack",
+    "reason": "education signal too weak (0 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-29T23:08:22.725Z"
+  },
+  {
+    "id": "yuzhang-zhong/roblox-style-video",
+    "reason": "education signal too weak (1 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-29T23:08:23.598Z"
+  },
+  {
+    "id": "youywef/workbuddy-unbound",
+    "reason": "education signal too weak (0 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-29T23:08:24.470Z"
+  },
+  {
+    "id": "jaichangpark/asd-ste100",
+    "reason": "education signal too weak (1 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-29T23:08:25.318Z"
+  },
+  {
+    "id": "johnnyliat/ip-checkup",
+    "reason": "education signal too weak (0 readme terms, 0 lesson files)",
+    "excludedAt": "2026-12-29T23:08:26.117Z"
+  },
+  {
+    "id": "constructelligence-lab/construction-agent-skills",
+    "reason": "llm: 内容为建筑行业AI Agent技能插件，非通用AI教程书籍或课程目录。",
+    "excludedAt": "2026-12-29T23:08:28.756Z"
+  },
+  {
+    "id": "pahlavanianmohammad/genai-toolbox-101",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-29T23:08:29.033Z"
+  },
+  {
+    "id": "sap-tutorials/abap-cloud-rs",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-29T23:08:29.316Z"
   }
 ]
