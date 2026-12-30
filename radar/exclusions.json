@@ -43668,5 +43668,25 @@
     "id": "sap-tutorials/abap-cloud-rs",
     "reason": "below 50 stars",
     "excludedAt": "2026-12-29T23:08:29.316Z"
+  },
+  {
+    "id": "crackit-dev/frontend-interview-kit",
+    "reason": "llm: 内容为前端面试资源汇总，非AI/LLM主题，且主要是链接集合而非成套课程",
+    "excludedAt": "2026-12-30T04:10:05.330Z"
+  },
+  {
+    "id": "abdulbasit-25/jarvis-using-html-css-and-js",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-30T04:10:05.658Z"
+  },
+  {
+    "id": "justkidding67/free-programming-books",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-30T04:10:05.972Z"
+  },
+  {
+    "id": "romeo712/awesome-ai-agents",
+    "reason": "below 50 stars",
+    "excludedAt": "2026-12-30T04:10:06.271Z"
   }
 ]
